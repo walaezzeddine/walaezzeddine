@@ -1,16 +1,23 @@
 ## Hi there 👋
 
+👋 Salut, je suis Wala Ezzeddine
 
-**walaezzeddine/walaezzeddine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Élève ingénieure en Informatique à l’École Nationale des Sciences de l’Informatique (ENSI), passionnée par l’Intelligence Artificielle, le Développement Web & Mobile, et la création de solutions intelligentes à fort impact.
 
-Here are some ideas to get you started:
+🚀 À propos de moi
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+
+🌱 J’approfondis mes compétences en Deep Learning, NLP, et MLOps.
+
+💡 J’aime concevoir des solutions innovantes, combinant IA + développement logiciel pour résoudre des problèmes réels.
+
+👯 Je cherche à collaborer sur des projets open-source en IA ou en mobile intelligent.
+
+💬 Ask me about : Machine Learning, Flutter, React Native, Node.js, Python, ESP32.
+
+📫 Comment me contacter : wala.ezzeddine@ensi-uma.tn
+
+😄 Langues : Arabe, Français, Anglais.
+
+⚡ Fun fact : J’adore transformer une simple idée en projet concret, du prototype à la version déployée 🚀
 
