@@ -2,7 +2,7 @@
 
 👋 Salut, je suis Wala Ezzeddine
 
-🎓 Élève ingénieure en Informatique à l’École Nationale des Sciences de l’Informatique (ENSI), passionnée par l’Intelligence Artificielle, le Développement Web & Mobile, et la création de solutions intelligentes à fort impact.
+🎓 Ingénieure Informatique diplomée de l’École Nationale des Sciences de l’Informatique (ENSI), passionnée par l’Intelligence Artificielle, le Développement Web & Mobile, et la création de solutions intelligentes à fort impact.
 
 🚀 À propos de moi
 
